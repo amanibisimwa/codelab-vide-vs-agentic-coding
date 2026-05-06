@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+@plugin "@tailwindcss/typography";
+
+:root.light .bg-\[\#0A0C10\] { background-color: #ffffff; }
+:root.light .text-\[\#C9D1D9\] { color: #1f2937; }
+:root.light .bg-\[\#161B22\] { background-color: #f3f4f6; }
+:root.light .border-\[\#30363D\] { border-color: #d1d5db; }
+:root.light .text-\[\#fff\] { color: #000000; }
+:root.light .text-\[\#8B949E\] { color: #4b5563; }
+:root.light .bg-\[\#000\] { background-color: #f9fafb; }
+:root.light .text-\[\#79C0FF\] { color: #1d4ed8; }
+:root.light .text-\[\#58A6FF\] { color: #2563eb; }
+:root.light .bg-\[\#30363D\] { background-color: #d1d5db; }
+:root.light .bg-\[rgba\(88\,166\,255\,0\.05\)\] { background-color: #eff6ff; }
+:root.light .border-\[rgba\(88\,166\,255\,0\.2\)\] { border-color: #93c5fd; }
+:root.light .bg-\[\#21262D\] { background-color: #f3f4f6; }
+:root.light .bg-\[\#0D1117\] { background-color: #ffffff; }
+:root.light .text-\[\#FFD33D\] { color: #854d0e; }
+:root.light .border-\[\#238636\]\/50 { border-color: rgba(22, 163, 74, 0.4); }
+:root.light .bg-\[\#238636\] { background-color: #16a34a; }
+:root.light .text-\[\#238636\] { color: #15803d; }
+:root.light .bg-\[\#30363D\]\/50 { background-color: rgba(209, 213, 223, 0.5); }
+:root.light .border-\[rgba\(240\,246\,252\,0\.1\)\] { border-color: rgba(0, 0, 0, 0.15); }
+:root.light .text-\[\#0A0C10\] { color: #0A0C10; }
+:root.light strong, 
+:root.light .prose-strong\:text-\[\#fff\] strong,
+:root.light .prose-headings\:text-\[\#fff\] h1,
+:root.light .prose-headings\:text-\[\#fff\] h2,
+:root.light .prose-headings\:text-\[\#fff\] h3,
+:root.light .prose-headings\:text-\[\#fff\] h4,
+:root.light .prose-headings\:text-white h1,
+:root.light .prose-headings\:text-white h2,
+:root.light .prose-headings\:text-white h3,
+:root.light .prose-headings\:text-white h4,
+:root.light .prose-strong\:text-white strong { 
+  color: #000000 !important; 
+}
+
+/* hovers */
+:root.light .hover\:bg-\[\#30363D\]:hover { background-color: #e5e7eb !important; }
+:root.light .hover\:text-\[\#C9D1D9\]:hover { color: #374151 !important; }
+:root.light .hover\:text-\[\#fff\]:hover { color: #111827 !important; }
+:root.light .hover\:border-\[\#58A6FF\]:hover { border-color: #3b82f6 !important; }
+:root.light .hover\:bg-\[\#161B22\]:hover { background-color: #f9fafb !important; }
+:root.light .hover\:bg-\[\#2ea043\]:hover { background-color: #15803d !important; }
+
+:root.light {
+  color-scheme: light;
+}
+:root.dark {
+  color-scheme: dark;
+}
