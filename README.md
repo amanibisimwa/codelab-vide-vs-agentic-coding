@@ -18,3 +18,5 @@ View your app in AI Studio: https://ai.studio/apps/fc2787d5-dcb6-4ee1-ace1-d8a25
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+# codelab-vide-vs-agentic-coding
